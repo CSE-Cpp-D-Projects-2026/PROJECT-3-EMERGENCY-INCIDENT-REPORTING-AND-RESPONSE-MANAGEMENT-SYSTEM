@@ -43,26 +43,6 @@ int main() {
             default:
             cout<<"nothing is implemented.\n";
 
-           /* case 1:
-            cout<<"Reporter management is selected\n";
-            break;
-            case 2:
-            cout<<"Incident management is selected\n";
-            break;
-            case 3:
-            cout<<"Response management is selected\n";
-            break;
-            case 4:
-            cout<<"Resource team management is selected\n";
-            break ;
-            case 5:
-            cout<<"report generartion\n";
-            break;
-            case 6:
-            cout<<"Exiting the system\n";
-            break;
-            default:
-            cout<<"INVALID CHOICE TRY AGAIN\n";*/
         }
     }while (choice!=6);
 
